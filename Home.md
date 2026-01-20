@@ -14,7 +14,7 @@ In this lab, several key pieces of electronic test equipment were introduced, in
 
 ## Methods and Test
 ### Assembly Procedures 
-All instruments were powered off before any connections were made. The digital altimeter (DMM) was set to the correct measurement mode before use, and lead placement was verified for each measurement. Resistance and capacitance measurements were taken with components disconnected from any power source, while voltage measurements were made with the DMM connected in parallel to the output being measured. 
+All instruments were powered off before any connections were made. The digital multimeter (DMM) was set to the correct measurement mode before use, and lead placement was verified for each measurement. Resistance and capacitance measurements were taken with components disconnected from any power source, while voltage measurements were made with the DMM connected in parallel to the output being measured. 
 
 Resistors were measured individually using the DMM and compared to their expected values based on the color codes and tolerances. The resistance of the test leads was measured and considered when evaluating the results. Capacitors were measured using the DMM's capacitance function, with attention paid to the polarity of electrolytic capacitors to ensure proper measurement.
 
