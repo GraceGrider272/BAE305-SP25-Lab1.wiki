@@ -1,5 +1,5 @@
 #  Lab 1 - Well-Equipped: Knowing Your Instruments 
-### Lab Members: Katelyn Grider - Logan Dykes 
+### Lab Members: Katelyn Grider - Logen Dykes 
 ### Submition: 1/26/26
 ***
 
@@ -26,7 +26,7 @@ The function generator was connected to a 10kΩ resistive load, and the oscillos
 * A Oscilloscope
 * A DC Power Supply 
 ### Text Procedures 
-## Resultes 
+## Results 
 > Tables
 > Drawings
 > Pictures 
