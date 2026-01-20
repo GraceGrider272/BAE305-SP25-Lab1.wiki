@@ -1,12 +1,12 @@
 #  Lab 1 - Well-Equipped: Knowing Your Instruments 
 ### Lab Members: Katelyn Grider - Logen Dykes 
-### Submition: 1/26/26
+### Submission: 1/26/26
 ***
 
 ## Introduction:
 Electronic measurement instruments are essential tools in engineering for analyzing, testing, and verifying circuit behavior. Accurate measurement of electrical quantities, such as voltage, resistance, capacitance, frequency, and signal amplitude, is critical for understanding and troubleshooting electronic systems. Developing familiarity with common laboratory instruments is, therefore, a foundational skill that supports more advanced experimentation and analysis.  
 
-In this lab, several key pieces of electronic test equipment were introduced, including a digital multimeter, an oscilloscope, a function generator, and a DC power supply. These instruments were used to measure and verify the values of resistors and capacitors, generate electrical signals, and compare results for collaboration and the submission of laboratory reports. 
+In this lab, several key pieces of electronic test equipment were introduced, including a digital multimeter, an oscilloscope, a function generator, and a DC power supply. These instruments were used to measure and verify the values of resistors and capacitors, generate electrical signals, and compare results for collaboration and the submission of laboratory reports. Furthermore, we created a repository in GitHub to store the lab reports. This report is stored in this repository as a wiki.
 ***
  ## Materials:
 * 4 Resistors 
@@ -18,15 +18,21 @@ All instruments were powered off before any connections were made. The digital m
 
 Resistors were measured individually using the DMM and compared to their expected values based on the color codes and tolerances. The resistance of the test leads was measured and considered when evaluating the results. Capacitors were measured using the DMM's capacitance function, with attention paid to the polarity of electrolytic capacitors to ensure proper measurement.
 
-The function generator was connected to a 10kΩ resistive load, and the oscilloscope was connected in parallel to observe the output waveform. The function generator was set to produce sinusoidal signals at different frequencies and amplitudes. Oscilloscope settings such as cartage scale, time scale, and channel selection were adjusted to clearly display the signal. Signal frequency and amplitude were measured using multiple oscilloscope methods and verified with the DMM. The DC power supply output was set and measured using the DMM, and auxiliary outputs were checked against expected values.
+The DC power supply output was set and measured using the DMM, and auxiliary outputs were checked against expected values. The function generator was connected to a 10kΩ resistive load, and the oscilloscope was connected in parallel to observe the output waveform. The function generator was set to produce sinusoidal signals at different frequencies and amplitudes. Oscilloscope settings such as cartage scale, time scale, and channel selection were adjusted to clearly display the signal. Signal frequency and amplitude were measured using multiple oscilloscope methods and verified with the DMM.
  
 ### Test Equipment 
-* A Digital Multimeter 
-* A Function Generator 
-* A Oscilloscope
-* A DC Power Supply 
-### Text Procedures 
+* Fluke 87 V DMM
+* Oscilloscope Tektronix TS2012
+* Function Generator
+* DC Power Supply
+### Test Procedures 
+* We measured for resistances by placing the DMM on the left and right sides of R1, R2, R3, and R4, respectively, and compared their measured values to the resistances and tolerances indicated by their color code.
+* To measure the capacitance of the capacitor we used the DMM in its farad measuring mode and placed the DMM on the left and right prongs of each capacitor, comparing the measured value to its indicated value.
+* To measure the voltage of DC power supply we first powered it on, set it to the desired voltage, plugged in the positive and ground wires, then used the DMM on the positive and ground wires to measure for voltage.
+* To measure the amplitude and frequency of the function generator (FG) we first connected a 10k ohm resistor to the output of the FG and set it to produce a 2kHz sine wave of maximum amplitude. We then observed these values in four different ways. First, we used the “Counting squares” method on the oscilloscope screen. Second, we used the moveable cursors on the oscilloscope. Third, we used the measurement features of the oscilloscope. Lastly, we used the DMM set to measure amperes and then set to measure hertz.
 ## Results 
+Our results from measuring resistors, capacitance, voltage output, and function generator output can be seen in the tables below.
+
 > Tables
 > Drawings
 > Pictures 
