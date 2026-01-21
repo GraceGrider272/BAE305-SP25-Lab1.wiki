@@ -29,7 +29,8 @@ The DC power supply output was set and measured using the DMM, and auxiliary out
 * We measured for resistances by placing the DMM on the left and right sides of R1, R2, R3, and R4, respectively, and compared their measured values to the resistances and tolerances indicated by their color code.
 
 Image 1: Measuring Resistor Values
-* <img width="220" height="288" alt="Screenshot 2026-01-21 151217" src="https://github.com/user-attachments/assets/6cd4ab34-2cff-446b-8a32-3d62cd5b0284" />
+* <img width="765" height="118" alt="Screenshot 2026-01-21 171132" src="https://github.com/user-attachments/assets/b60de0e1-912e-4582-8aa6-00f348cce3b5" />
+
 
 * To measure the capacitance of the capacitor we used the DMM in its farad measuring mode and placed the DMM on the left and right prongs of each capacitor, comparing the measured value to its indicated value.
 * To measure the voltage of DC power supply we first powered it on, set it to the desired voltage, plugged in the positive and ground wires, then used the DMM on the positive and ground wires to measure for voltage.
