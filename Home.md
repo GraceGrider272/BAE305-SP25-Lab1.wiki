@@ -33,6 +33,18 @@ The DC power supply output was set and measured using the DMM, and auxiliary out
 ## Results 
 Our results from measuring resistors, capacitance, voltage output, and function generator output can be seen in the tables below.
 
+Table 1: Series Resistance Values
+* <img width="762" height="115" alt="Screenshot 2026-01-21 145031" src="https://github.com/user-attachments/assets/ba2564ca-97b2-429c-9370-c6a30937e6dd" />
+
+Table 2: Capacitance Values
+* <img width="558" height="212" alt="Screenshot 2026-01-21 145552" src="https://github.com/user-attachments/assets/3cc2e56c-20fc-40c3-b5c4-fa41284458ff" />
+
+Table 3: DC Power Supply Voltage Values
+* <img width="481" height="185" alt="Screenshot 2026-01-21 145842" src="https://github.com/user-attachments/assets/e9dbae3a-d267-4db7-9197-02d1be4387d5" />
+
+Table 4: Function Generator values measured by each method
+* <img width="480" height="116" alt="Screenshot 2026-01-21 145856" src="https://github.com/user-attachments/assets/4ba8d8b8-4ee9-4807-9a26-3411314b3da7" />
+
 > Tables
 > Drawings
 > Pictures 
