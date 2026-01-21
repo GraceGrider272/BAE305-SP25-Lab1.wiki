@@ -42,7 +42,7 @@ Table 2: Capacitance Values
 Table 3: DC Power Supply Voltage Values
 * <img width="481" height="185" alt="Screenshot 2026-01-21 145842" src="https://github.com/user-attachments/assets/e9dbae3a-d267-4db7-9197-02d1be4387d5" />
 
-Table 4: Function Generator values measured by each method
+Table 4: Function Generator Values Measured by Each Method
 * <img width="480" height="116" alt="Screenshot 2026-01-21 145856" src="https://github.com/user-attachments/assets/4ba8d8b8-4ee9-4807-9a26-3411314b3da7" />
 
 > Tables
