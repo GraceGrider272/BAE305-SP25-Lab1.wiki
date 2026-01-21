@@ -27,9 +27,23 @@ The DC power supply output was set and measured using the DMM, and auxiliary out
 * DC Power Supply
 ### Test Procedures 
 * We measured for resistances by placing the DMM on the left and right sides of R1, R2, R3, and R4, respectively, and compared their measured values to the resistances and tolerances indicated by their color code.
+
+Image 1: Measuring Resistor Values
+* <img width="220" height="288" alt="Screenshot 2026-01-21 151217" src="https://github.com/user-attachments/assets/6cd4ab34-2cff-446b-8a32-3d62cd5b0284" />
+
 * To measure the capacitance of the capacitor we used the DMM in its farad measuring mode and placed the DMM on the left and right prongs of each capacitor, comparing the measured value to its indicated value.
 * To measure the voltage of DC power supply we first powered it on, set it to the desired voltage, plugged in the positive and ground wires, then used the DMM on the positive and ground wires to measure for voltage.
+
+Image 2: Measuring Voltage from the DC Power Supply
+
+<img width="366" height="252" alt="Screenshot 2026-01-21 151245" src="https://github.com/user-attachments/assets/67fe7033-bdf8-4672-9723-ce7f44d0fb6d" />
+
 * To measure the amplitude and frequency of the function generator (FG) we first connected a 10k ohm resistor to the output of the FG and set it to produce a 2kHz sine wave of maximum amplitude. We then observed these values in four different ways. First, we used the “Counting squares” method on the oscilloscope screen. Second, we used the moveable cursors on the oscilloscope. Third, we used the measurement features of the oscilloscope. Lastly, we used the DMM set to measure amperes and then set to measure hertz.
+
+Image 3: Measuring Amperage on the Function Generator through the 10k ohm Resistor
+
+<img width="376" height="272" alt="Screenshot 2026-01-21 151236" src="https://github.com/user-attachments/assets/fc5d4afd-7924-400f-afd9-07d0fe154379" />
+
 ## Results 
 Our results from measuring resistors, capacitance, voltage output, and function generator output can be seen in the tables below.
 
