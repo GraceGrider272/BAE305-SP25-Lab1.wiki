@@ -59,9 +59,6 @@ Table 3: DC Power Supply Voltage Values
 Table 4: Function Generator Values Measured by Each Method
 * <img width="480" height="116" alt="Screenshot 2026-01-21 145856" src="https://github.com/user-attachments/assets/4ba8d8b8-4ee9-4807-9a26-3411314b3da7" />
 
-> Tables
-> Drawings
-> Pictures 
 ## Discussions
 > answer to proposed questions 
 ## Conclusion  
