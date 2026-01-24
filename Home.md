@@ -73,7 +73,7 @@ Table 3: DC Power Supply Voltage Values
 Table 4: Function Generator Values Measured by Each Method
 * <img width="480" height="116" alt="Screenshot 2026-01-21 145856" src="https://github.com/user-attachments/assets/4ba8d8b8-4ee9-4807-9a26-3411314b3da7" />
 
-## Discussions
+## Discussion
 
 All resistors and capacitors measured during this lab were within their expected tolerance ranges once instrument offsets were taken into account. The digital multimeter (DMM) showed a small inherent value when no component was connected: approximately 0.2 Ω for resistance and 300 pF for capacitance. After subtracting these baseline values from the measured results, all resistor values fell within their specified tolerance limits, and all capacitor values matched their expected values. During capacitor measurements, polarity was only a factor for electrolytic capacitors, as they are polarized components. The ceramic capacitors showed no change in measured value when the polarity was reversed, as expected since they are non-polarized. 
 
