@@ -18,8 +18,17 @@ All instruments were powered off before any connections were made. The digital m
 
 Resistors were measured individually using the DMM and compared to their expected values based on the color codes and tolerances. The resistance of the test leads was measured and considered when evaluating the results. Capacitors were measured using the DMM's capacitance function, with attention paid to the polarity of electrolytic capacitors to ensure proper measurement.
 
+![image](https://github.com/user-attachments/assets/05aa3350-fe5d-473d-b412-e9b7a9e9f856)
+> Set up example of how both resistors and capacitors are measured
+
 The DC power supply output was set and measured using the DMM, and auxiliary outputs were checked against expected values. The function generator was connected to a 10kΩ resistive load, and the oscilloscope was connected in parallel to observe the output waveform. The function generator was set to produce sinusoidal signals at different frequencies and amplitudes. Oscilloscope settings such as cartage scale, time scale, and channel selection were adjusted to clearly display the signal. Signal frequency and amplitude were measured using multiple oscilloscope methods and verified with the DMM.
  
+![image](https://github.com/user-attachments/assets/77778355-cd6e-4f18-9883-4b846fd4267c)
+>Photo showing the setting used on the Function Generator
+
+![image](https://github.com/user-attachments/assets/9e2b4b89-bc51-443d-b1bc-4699e4fc9cf4)
+> Photo showing the set up of measuring the DC Power Supply 
+
 ### Test Equipment 
 * Fluke 87 V DMM
 * Oscilloscope Tektronix TS2012
